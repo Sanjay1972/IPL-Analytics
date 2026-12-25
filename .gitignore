@@ -23,7 +23,6 @@ data/
 # Model artifacts
 *.h5
 *.keras
-*.pt
 *.pth
 *.pkl
 *.joblib
